@@ -1,0 +1,1087 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="成都·一号别墅A" group-title="iPanda",成都·一号别墅A
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao09_2/index.m3u8
+#EXTINF:-1 tvg-id="成都·一号别墅B" group-title="iPanda",成都·一号别墅B
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao10_2/index.m3u8
+#EXTINF:-1 tvg-id="成都·六号别墅A" group-title="iPanda",成都·六号别墅A
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao03_2/index.m3u8
+#EXTINF:-1 tvg-id="成都·六号别墅B" group-title="iPanda",成都·六号别墅B
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao04_2/index.m3u8
+#EXTINF:-1 tvg-id="成都·幼儿园A" group-title="iPanda",成都·幼儿园A
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao05_2/index.m3u8
+#EXTINF:-1 tvg-id="成都·幼儿园B" group-title="iPanda",成都·幼儿园B
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao06_2/index.m3u8
+#EXTINF:-1 tvg-id="成都·成年园A" group-title="iPanda",成都·成年园A
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao01_2/index.m3u8
+#EXTINF:-1 tvg-id="成都·成年园B" group-title="iPanda",成都·成年园B
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao02_2/index.m3u8
+#EXTINF:-1 tvg-id="成都·母子园A" group-title="iPanda",成都·母子园A
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao07_2/index.m3u8
+#EXTINF:-1 tvg-id="成都·母子园B" group-title="iPanda",成都·母子园B
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao08_2/index.m3u8
+#EXTINF:-1 tvg-id="都江堰·优悠" group-title="iPanda",都江堰·优悠
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao15_2/index.m3u8
+#EXTINF:-1 tvg-id="都江堰·吉福A" group-title="iPanda",都江堰·吉福A
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao11_2/index.m3u8
+#EXTINF:-1 tvg-id="都江堰·吉福B" group-title="iPanda",都江堰·吉福B
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao18_2/index.m3u8
+#EXTINF:-1 tvg-id="都江堰·新乔" group-title="iPanda",都江堰·新乔
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao13_2/index.m3u8
+#EXTINF:-1 tvg-id="都江堰·春野、秋野" group-title="iPanda",都江堰·春野、秋野
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao20_2/index.m3u8
+#EXTINF:-1 tvg-id="都江堰·瑞喜、乔怡A" group-title="iPanda",都江堰·瑞喜、乔怡A
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao12_2/index.m3u8
+#EXTINF:-1 tvg-id="都江堰·瑞喜、乔怡B" group-title="iPanda",都江堰·瑞喜、乔怡B
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao16_2/index.m3u8
+#EXTINF:-1 tvg-id="都江堰·青灵" group-title="iPanda",都江堰·青灵
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao14_2/index.m3u8
+#EXTINF:-1 tvg-id="CHC家庭影院" group-title="中数传媒",CHC家庭影院
+http://218.13.139.26:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="日喀则汉语" group-title="云南西藏",日喀则汉语
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fea8b896e47d12b4b6a5d425dbc8fa
+#EXTINF:-1 tvg-id="日喀则藏语" group-title="云南西藏",日喀则藏语
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=383d674a87e7a622c612d788936a77
+#EXTINF:-1 tvg-id="红河" group-title="云南西藏",红河
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=32bc5ff24d994245d5a2ac924911ae
+#EXTINF:-1 tvg-id="NHL FAST" group-title="体育",NHL FAST
+https://nhl-firetv.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 tvg-id="纬来体育" group-title="体育",纬来体育
+https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
+#EXTINF:-1 tvg-id="三汊河" group-title="南京景观",三汊河
+https://nklive2.nbs.cn/hls/e01482be-9a78-4c14-a76a-250f733fd993/index.m3u8
+#EXTINF:-1 tvg-id="五马渡" group-title="南京景观",五马渡
+https://nklive1.nbs.cn/hls/019fe26e-5595-4330-a3be-df72d5e01e6b/index.m3u8
+#EXTINF:-1 tvg-id="北极阁" group-title="南京景观",北极阁
+https://nklive2.nbs.cn/hls/157b42cc-93a7-42aa-89e7-0a07452ad4c3/index.m3u8
+#EXTINF:-1 tvg-id="南京南站" group-title="南京景观",南京南站
+https://nklive2.nbs.cn/hls/ed208474-9d66-48d1-adfe-55f0d783915c/index.m3u8
+#EXTINF:-1 tvg-id="南京眼" group-title="南京景观",南京眼
+https://nklive2.nbs.cn/hls/2496cb32-fa2a-469b-bfd7-2d1991d671d5/index.m3u8
+#EXTINF:-1 tvg-id="新庄立交" group-title="南京景观",新庄立交
+https://nklive2.nbs.cn/hls/e75a4b63-c05f-49c1-9d53-9c24c09107de/index.m3u8
+#EXTINF:-1 tvg-id="石臼湖" group-title="南京景观",石臼湖
+https://nklive1.nbs.cn/hls/2a317dc5-f482-48ce-8bad-20a0b33926a3/index.m3u8
+#EXTINF:-1 tvg-id="石象路" group-title="南京景观",石象路
+https://yunlive.nbs.cn/live/mzb_sxl_1/playlist.m3u8
+#EXTINF:-1 tvg-id="紫金山" group-title="南京景观",紫金山
+https://nklive2.nbs.cn/hls/aff6d607-073a-4b4b-ab42-2f65f2b9ac4c/index.m3u8
+#EXTINF:-1 tvg-id="长江大桥" group-title="南京景观",长江大桥
+https://nklive2.nbs.cn/hls/292e69b9-9ca1-4908-bba0-32438dd7c464/index.m3u8
+#EXTINF:-1 tvg-id="音乐台" group-title="南京景观",音乐台
+https://nklive1.nbs.cn/hls/3c38d3ba-ee74-4b93-933c-da8e1e5418fa/index.m3u8
+#EXTINF:-1 tvg-id="鱼嘴" group-title="南京景观",鱼嘴
+https://nklive2.nbs.cn/hls/509207c4-e2b1-43f0-b8f0-f04d0f584ed8/index.m3u8
+#EXTINF:-1 tvg-id="鼓楼广场" group-title="南京景观",鼓楼广场
+https://nklive2.nbs.cn/hls/82df63bc-e231-4b84-a277-30f603dd44ca/index.m3u8
+#EXTINF:-1 tvg-id="澳亚卫视台" group-title="卫视",澳亚卫视台
+http://218.13.139.26:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东南卫视" group-title="卫视频道",东南卫视
+http://218.13.139.26:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东方卫视" group-title="卫视频道",东方卫视
+http://218.13.139.26:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="北京卫视" group-title="卫视频道",北京卫视
+http://218.13.139.26:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
+http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="嘉佳卡通" group-title="卫视频道",嘉佳卡通
+http://218.13.139.26:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="四川卫视" group-title="卫视频道",四川卫视
+http://218.13.139.26:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="天津卫视" group-title="卫视频道",天津卫视
+http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安徽卫视" group-title="卫视频道",安徽卫视
+http://218.13.139.26:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" group-title="卫视频道",山东卫视
+http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" group-title="卫视频道",广东卫视
+http://218.13.139.26:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江苏卫视" group-title="卫视频道",江苏卫视
+http://218.13.139.26:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
+http://218.13.139.26:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
+http://218.13.139.26:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="深圳卫视" group-title="卫视频道",深圳卫视
+http://218.13.139.26:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" group-title="卫视频道",湖北卫视
+http://218.13.139.26:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" group-title="卫视频道",湖南卫视
+http://218.13.139.26:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
+http://218.13.139.26:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
+http://218.13.139.26:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="陕西卫视" group-title="卫视频道",陕西卫视
+http://218.13.139.26:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="青海卫视" group-title="卫视频道",青海卫视
+http://218.13.139.26:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="仁寿" group-title="四川地区",仁寿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a6170a7ae791dfff046ed0b6e6ba50
+#EXTINF:-1 tvg-id="仪陇" group-title="四川地区",仪陇
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c6147dbf95e3497d59b5c51a46aca9
+#EXTINF:-1 tvg-id="南溪" group-title="四川地区",南溪
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5a74278657a197cf5d2ebf1f9d4af6
+#EXTINF:-1 tvg-id="名山综合频道" group-title="四川地区",名山综合频道
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=775ccd2ed94c1b82693d1c807d449d
+#EXTINF:-1 tvg-id="大竹" group-title="四川地区",大竹
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2c3790a2798e578b0511c91c0cc445
+#EXTINF:-1 tvg-id="天全新闻频道" group-title="四川地区",天全新闻频道
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=88efcddd2738ca66152e85365c5fb6
+#EXTINF:-1 tvg-id="巴南综合" group-title="四川地区",巴南综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8b7ce3bff0448749674703849ecb58
+#EXTINF:-1 tvg-id="成都高新" group-title="四川地区",成都高新
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=39a7eab85ac0f0d4ae98eae34387f9
+#EXTINF:-1 tvg-id="汉源" group-title="四川地区",汉源
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=47e11be53b5b8ccc55dbbf94c32f28
+#EXTINF:-1 tvg-id="洪雅" group-title="四川地区",洪雅
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8726b937ad3aa92b2f06df2d94c4ac
+#EXTINF:-1 tvg-id="筠连综合" group-title="四川地区",筠连综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c7b60776e0e73ec443303700429b11
+#EXTINF:-1 tvg-id="荣县" group-title="四川地区",荣县
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=11082bd10dac50bbee17d656ce3924
+#EXTINF:-1 tvg-id="荥经" group-title="四川地区",荥经
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=332880a083394681d497f8d6a937f8
+#EXTINF:-1 tvg-id="营山" group-title="四川地区",营山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=88aed6e2c7b8a54de350149b75ce47
+#EXTINF:-1 tvg-id="阆中" group-title="四川地区",阆中
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=665111b99b453498fec845bdabaa39
+#EXTINF:-1 tvg-id="雅安文化" group-title="四川地区",雅安文化
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=44d3f5b2bb76b16c0071c322e2f0e6
+#EXTINF:-1 tvg-id="雅安新闻" group-title="四川地区",雅安新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bf45572a6281d5b08eb21c35a33ccb
+#EXTINF:-1 tvg-id="CNN" group-title="国际",CNN
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 tvg-id="Global News" group-title="国际",Global News
+https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8
+#EXTINF:-1 tvg-id="RT News" group-title="国际",RT News
+https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-id="TV Brics" group-title="国际",TV Brics
+https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="The First" group-title="国际",The First
+https://thefirst-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WION" group-title="国际",WION
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1 tvg-id="CGTN纪录" group-title="国际频道补充",CGTN纪录
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-id="CCTV1" group-title="央视频道",CCTV1
+http://218.13.139.26:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV10" group-title="央视频道",CCTV10
+http://218.13.139.26:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV11" group-title="央视频道",CCTV11
+http://218.13.139.26:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" group-title="央视频道",CCTV12
+http://218.13.139.26:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV13" group-title="央视频道",CCTV13
+http://218.13.139.26:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV14" group-title="央视频道",CCTV14
+http://218.13.139.26:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV15" group-title="央视频道",CCTV15
+http://218.13.139.26:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV17" group-title="央视频道",CCTV17
+http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV2" group-title="央视频道",CCTV2
+http://218.13.139.26:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV3" group-title="央视频道",CCTV3
+http://218.13.139.26:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" group-title="央视频道",CCTV4
+http://218.13.139.26:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5" group-title="央视频道",CCTV5
+http://218.13.139.26:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5+" group-title="央视频道",CCTV5+
+http://218.13.139.26:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6" group-title="央视频道",CCTV6
+http://218.13.139.26:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV7" group-title="央视频道",CCTV7
+http://218.13.139.26:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" group-title="央视频道",CCTV8
+http://218.13.139.26:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV9" group-title="央视频道",CCTV9
+http://218.13.139.26:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安庆新闻" group-title="安徽地区",安庆新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8dbf5f53b55307c8e66ec23d97cab5
+#EXTINF:-1 tvg-id="安庆经济生活" group-title="安徽地区",安庆经济生活
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=af27f7542ae1c6c2d3408a523eabe3
+#EXTINF:-1 tvg-id="广德生活" group-title="安徽地区",广德生活
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=abe6264e8311eec04aaa029f93696c
+#EXTINF:-1 tvg-id="阜南" group-title="安徽地区",阜南
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f137bd743f02a638d54dba6245b2ed
+#EXTINF:-1 tvg-id="马鞍山科教" group-title="安徽地区",马鞍山科教
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ae29519bbe0bd5158b383962558f4d
+#EXTINF:-1 tvg-id="马鞍山综合" group-title="安徽地区",马鞍山综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7728206ff10d86e1f244672618339f
+#EXTINF:-1 tvg-id="Pet Club TV" group-title="宠物",Pet Club TV
+https://petclub-samsungaus.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 tvg-id="Kartoon Channel" group-title="少儿",Kartoon Channel
+https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="济宁生活" group-title="山东地区",济宁生活
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d91637666aeac399bacca44aede7d1
+#EXTINF:-1 tvg-id="济宁综合" group-title="山东地区",济宁综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6d45ff4f069fcfc609a9a83185a129
+#EXTINF:-1 tvg-id="南国都市" group-title="广东潮汕",南国都市
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=967c951ee2f8cc41b4b9d9a02f4772
+#EXTINF:-1 tvg-id="广州南国都市" group-title="广东潮汕",广州南国都市
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f1da8793fc6666c3ef624f195d39d7&i=4
+#EXTINF:-1 tvg-id="广州南国都市4k" group-title="广东潮汕",广州南国都市4k
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5c4a532bcb877d3b6e71b16a62889d
+#EXTINF:-1 tvg-id="广州综合频道" group-title="广东潮汕",广州综合频道
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d6cec136bac299b51430d509a7cbf8&i=3
+#EXTINF:-1 tvg-id="东莞生活资讯" group-title="广东频道",东莞生活资讯
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3e69c573ea7a5826978af850d5b545
+#EXTINF:-1 tvg-id="东莞综合" group-title="广东频道",东莞综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d430f5a7a959e304fc2a585b4a80fd
+#EXTINF:-1 tvg-id="广东体育" group-title="广东频道",广东体育
+http://218.13.139.26:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东少儿" group-title="广东频道",广东少儿
+http://218.13.139.26:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东新闻" group-title="广东频道",广东新闻
+http://218.13.139.26:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东珠江" group-title="广东频道",广东珠江
+http://218.13.139.26:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广州新闻" group-title="广东频道",广州新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b2bf18a51d7b5b9e8898486c0b89a5&i=2
+#EXTINF:-1 tvg-id="广州综合" group-title="广东频道",广州综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7966e862c6657d38a3e746fcacb1c6&i=2
+#EXTINF:-1 tvg-id="南宁文旅HD" group-title="广西地区",南宁文旅HD
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e7d21de72cec61f1285be78f1777a0
+#EXTINF:-1 tvg-id="南宁新闻综合" group-title="广西节目",南宁新闻综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=320a16f584c440c13c2a00b281bbed
+#EXTINF:-1 tvg-id="CW Forever" group-title="影视",CW Forever
+https://d1sknsnbkyvie.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8
+#EXTINF:-1 tvg-id="CW Gold" group-title="影视",CW Gold
+https://d1d726ny1vain2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-femoe55fvrdvc/3bef8470-bcb1-49b1-a816-0737fa4c27cd/0.m3u8
+#EXTINF:-1 tvg-id="LG 1" group-title="影视",LG 1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=10957&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&ge
+#EXTINF:-1 tvg-id="LG 1 Film" group-title="影视",LG 1 Film
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15465&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&ge
+#EXTINF:-1 tvg-id="LG 1 Spotlight" group-title="影视",LG 1 Spotlight
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13959&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&ge
+#EXTINF:-1 tvg-id="Mytime Movie" group-title="影视",Mytime Movie
+https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="南京教育科技" group-title="教育",南京教育科技
+https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
+#EXTINF:-1 tvg-id="洛阳科教" group-title="教育",洛阳科教
+https://live.lytv.com.cn/live/LYTV2.m3u8
+#EXTINF:-1 tvg-id="China Travel" group-title="文旅",China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+#EXTINF:-1 tvg-id="Love Nature 4K" group-title="文旅",Love Nature 4K
+https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
+#EXTINF:-1 tvg-id="RT Documentary" group-title="文旅",RT Documentary
+https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-id="WildEarth" group-title="文旅",WildEarth
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1 tvg-id="五家渠综合频道" group-title="新疆地区",五家渠综合频道
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2f3fb87afa31d90d165928e9be7657
+#EXTINF:-1 tvg-id="布尔津哈语综合" group-title="新疆地区",布尔津哈语综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1cc02749dcf956e70527c48200d055
+#EXTINF:-1 tvg-id="布尔津汉语综合" group-title="新疆地区",布尔津汉语综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9b75ee2a73c3e56a7873e895c32dee
+#EXTINF:-1 tvg-id="南京十八·生活" group-title="江苏",南京十八·生活
+https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
+#EXTINF:-1 tvg-id="南京文旅纪录" group-title="江苏",南京文旅纪录
+https://nklive.nbs.cn/hls/cf27b244-95c1-4335-b78c-e9aac337f18d/index.m3u8
+#EXTINF:-1 tvg-id="扬州新闻" group-title="江苏",扬州新闻
+https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
+#EXTINF:-1 tvg-id="扬州民生" group-title="江苏",扬州民生
+https://yztv-wshls.yzbtv.cn/live/8bd.m3u8
+#EXTINF:-1 tvg-id="江都频道" group-title="江苏",江都频道
+https://yztv-wshls.yzbtv.cn/live/8c1.m3u8
+#EXTINF:-1 tvg-id="苏州4K" group-title="江苏",苏州4K
+https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
+#EXTINF:-1 tvg-id="苏州文化生活" group-title="江苏",苏州文化生活
+https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+#EXTINF:-1 tvg-id="苏州新闻综合" group-title="江苏",苏州新闻综合
+https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+#EXTINF:-1 tvg-id="苏州生活资讯" group-title="江苏",苏州生活资讯
+https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+#EXTINF:-1 tvg-id="苏州电影娱乐" group-title="江苏",苏州电影娱乐
+https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+#EXTINF:-1 tvg-id="苏州社会经济" group-title="江苏",苏州社会经济
+https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+#EXTINF:-1 tvg-id="邗江频道" group-title="江苏",邗江频道
+https://yztv-wshls.yzbtv.cn/live/8c3.m3u8
+#EXTINF:-1 tvg-id="南京科教" group-title="江苏节目",南京科教
+https://nklive1.nbs.cn/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
+#EXTINF:-1 tvg-id="乐安" group-title="江西地区",乐安
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c0f706709ae6d216ce017c23c57438&i=1
+#EXTINF:-1 tvg-id="信丰" group-title="江西地区",信丰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f97da2a192cc477a725e51181075a1&i=1
+#EXTINF:-1 tvg-id="南康" group-title="江西地区",南康
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cf5b38a9c153caaaa416b0d736ae96&i=1
+#EXTINF:-1 tvg-id="玉山" group-title="江西地区",玉山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6c37b29a8ca85a38fb98dca8b2e784&i=1
+#EXTINF:-1 tvg-id="瑞金" group-title="江西地区",瑞金
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c62cf0d9ea91d677235f79bbf266eb&i=1
+#EXTINF:-1 tvg-id="兴隆" group-title="河北地区",兴隆
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=91fbe12fdc70bde5d1bbeb1c24318c
+#EXTINF:-1 tvg-id="双滦新闻" group-title="河北地区",双滦新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1469256f1e712b63e2dbdeffce056d
+#EXTINF:-1 tvg-id="平泉" group-title="河北地区",平泉
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bb9fd7a232b71bbdac0485aa6c881f
+#EXTINF:-1 tvg-id="徐水" group-title="河北地区",徐水
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=08c89fd8f99203cbda5a9aa2929694
+#EXTINF:-1 tvg-id="昌黎" group-title="河北地区",昌黎
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=eaed2bb5a15b55ff0166b6ad322968
+#EXTINF:-1 tvg-id="邢台生活" group-title="河北地区",邢台生活
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fcec5fc4ad6c1ed21d5faca123f1da
+#EXTINF:-1 tvg-id="邢台综合" group-title="河北地区",邢台综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c6ba8fd68507bf10848a561388af03
+#EXTINF:-1 tvg-id="邯郸公共" group-title="河北地区",邯郸公共
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a587637e15674b3d04395f2d799270&i=0
+#EXTINF:-1 tvg-id="邯郸科技教育" group-title="河北地区",邯郸科技教育
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7db1f69ed96fcfd01f04391778acd8
+#EXTINF:-1 tvg-id="洛阳文旅" group-title="河南",洛阳文旅
+https://live.lytv.com.cn/live/LYTV3.m3u8
+#EXTINF:-1 tvg-id="洛阳新闻综合" group-title="河南",洛阳新闻综合
+https://live.lytv.com.cn/live/LYTV1.m3u8
+#EXTINF:-1 tvg-id="驻马店公共" group-title="河南地区",驻马店公共
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0ce6d08058cbbb95d5a969185dc7f2
+#EXTINF:-1 tvg-id="驻马店新闻" group-title="河南地区",驻马店新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=12b593189e974d7309ea1419d1b8a6
+#EXTINF:-1 tvg-id="嘉善" group-title="浙江二区",嘉善
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=614df37e37ae5c63891449e726ad6c
+#EXTINF:-1 tvg-id="海宁生活" group-title="浙江二区",海宁生活
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b51da35c37cfac772dcd096336b411
+#EXTINF:-1 tvg-id="浙江公共新闻" group-title="浙江地区",浙江公共新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3f3fe352f333a00a9627b572e53212
+#EXTINF:-1 tvg-id="浙江教科影视" group-title="浙江地区",浙江教科影视
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1960382fd65b7b81896d95ae8de8c6
+#EXTINF:-1 tvg-id="浙江民生休闲" group-title="浙江地区",浙江民生休闲
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=993b16c6bd4e96b12c523436de44c0
+#EXTINF:-1 tvg-id="浙江经视" group-title="浙江地区",浙江经视
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9fad7485fccadf4bb0c2526d02dd2c
+#EXTINF:-1 tvg-id="浙江钱江都市" group-title="浙江地区",浙江钱江都市
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b785ccbb20779e2df03e987a139076
+#EXTINF:-1 tvg-id="海宁" group-title="浙江地区",海宁
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=17aee14cb4907c8fa308e070746147
+#EXTINF:-1 tvg-id="龙游新闻" group-title="浙江地区",龙游新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=33f078a6fb51c9e00acd0573045b5e
+#EXTINF:-1 tvg-id="龙游生活" group-title="浙江地区",龙游生活
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a2e129df32a3607bf39177314ebbac
+#EXTINF:-1 tvg-id="之江纪录" group-title="浙江节目",之江纪录
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=30cc1bac743458af75746174f55766
+#EXTINF:-1 tvg-id="浙江少儿" group-title="浙江节目",浙江少儿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cb985cae13b8b42cf24c349f98340a
+#EXTINF:-1 tvg-id="浙江新闻" group-title="浙江节目",浙江新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dc1fe84d4f6fe21c4c1efbc39d29ae
+#EXTINF:-1 tvg-id="温州新闻" group-title="浙江节目",温州新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1f2592eb2c3774d05a3416e2f37e90
+#EXTINF:-1 tvg-id="凤凰中文台" group-title="港台节目",凤凰中文台
+http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="香港翡翠" group-title="港台节目",香港翡翠
+http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="三都" group-title="湖北地区",三都
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ea8f88efff4b63f86eb899576a8028
+#EXTINF:-1 tvg-id="恩施文旅" group-title="湖北地区",恩施文旅
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=639c028758edd11f622e36c3c826c9
+#EXTINF:-1 tvg-id="麻城综合" group-title="湖北地区",麻城综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4953bf709b314728ddd50e103508d6
+#EXTINF:-1 tvg-id="古浪综合" group-title="甘肃地区",古浪综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9fe8d8fc191f7b638633f648da066f
+#EXTINF:-1 tvg-id="甘南综合" group-title="甘肃地区",甘南综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=543cba803a76ca2fe7a845c5252641
+#EXTINF:-1 tvg-id="陇西" group-title="甘肃地区",陇西
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2826615ed92c79bc0f67fa75d6e38e
+#EXTINF:-1 tvg-id="TFgirls-贾玲张小斐" group-title="相声小品",TFgirls-贾玲张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=49956fdfea0637910716a25b9b60ac
+#EXTINF:-1 tvg-id="一会老公回来了-高晓攀" group-title="相声小品",一会老公回来了-高晓攀
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6f6c1a3e58426434cc254dec401307
+#EXTINF:-1 tvg-id="一夜心跳-曹云金" group-title="相声小品",一夜心跳-曹云金
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=996da6b734a338f6b62ae6469cac87
+#EXTINF:-1 tvg-id="一定找到你-郭冬临刘涛" group-title="相声小品",一定找到你-郭冬临刘涛
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7e2cdb510acbfbaff36e5da7a220f9
+#EXTINF:-1 tvg-id="一年又一年-贾玲张小斐" group-title="相声小品",一年又一年-贾玲张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=48869e66b3adbcde9165bc28aefa80
+#EXTINF:-1 tvg-id="一张火车票-周卫星何晶晶" group-title="相声小品",一张火车票-周卫星何晶晶
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9b733caccc36285592af5db9bd8fcd
+#EXTINF:-1 tvg-id="一念天堂-沈腾" group-title="相声小品",一念天堂-沈腾
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c36b23bd2efbaca01ca2343484f574
+#EXTINF:-1 tvg-id="一醉十年-郭冬临" group-title="相声小品",一醉十年-郭冬临
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=79df7b7b7f1bdc69bc5cc093db19c8
+#EXTINF:-1 tvg-id="上海滩-小沈阳文松" group-title="相声小品",上海滩-小沈阳文松
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=01aa67eb43de8383e6c82d31620e39
+#EXTINF:-1 tvg-id="不差钱" group-title="相声小品",不差钱
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3ce4cdc5736769acc563cc97d18239
+#EXTINF:-1 tvg-id="不差钱-赵本山小沈阳" group-title="相声小品",不差钱-赵本山小沈阳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9cbdfdf4ac4e77f5e72e87e422f64f
+#EXTINF:-1 tvg-id="两个弄潮儿-牛群冯巩" group-title="相声小品",两个弄潮儿-牛群冯巩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ad017d97c6417a2a602d40457483b2
+#EXTINF:-1 tvg-id="两肋插刀-张春丰王博李欢欢" group-title="相声小品",两肋插刀-张春丰王博李欢欢
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0c07616d05251793b0c98d415d5df8
+#EXTINF:-1 tvg-id="中奖了" group-title="相声小品",中奖了
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=736f44b5576486084982ebd25bcdd9
+#EXTINF:-1 tvg-id="中奖了-赵本山" group-title="相声小品",中奖了-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=32962ecbb59288d2279a0e2e00d59a
+#EXTINF:-1 tvg-id="主角与配角-陈佩斯" group-title="相声小品",主角与配角-陈佩斯
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fa2cf7ee363de3b028df3de59e2aff
+#EXTINF:-1 tvg-id="九儿-贾玲陈赫许君聪" group-title="相声小品",九儿-贾玲陈赫许君聪
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6dabda5061864b5ef00260c06ed33f
+#EXTINF:-1 tvg-id="互联网体检-蒋诗萌" group-title="相声小品",互联网体检-蒋诗萌
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d6f1467d67115a74dc9c55eeb9c19b
+#EXTINF:-1 tvg-id="五两银子-许君聪" group-title="相声小品",五两银子-许君聪
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1aac841bac0e72d4ea72f29a76f8b2
+#EXTINF:-1 tvg-id="今儿倍儿爽-冯巩贾旭明" group-title="相声小品",今儿倍儿爽-冯巩贾旭明
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=165eaa60fb18d64bbad2f522e69a88
+#EXTINF:-1 tvg-id="今天的幸福-沈腾艾伦" group-title="相声小品",今天的幸福-沈腾艾伦
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c05e8bd185c0757f9a7dd1f8976dbf
+#EXTINF:-1 tvg-id="今天的幸福2-沈腾马丽" group-title="相声小品",今天的幸福2-沈腾马丽
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=78bcce7e277d8a3d9c75e548f09ef1
+#EXTINF:-1 tvg-id="体验美味-宋晓峰" group-title="相声小品",体验美味-宋晓峰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f16efd8242746ef125ba78cafebb92
+#EXTINF:-1 tvg-id="你摊上事了" group-title="相声小品",你摊上事了
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f72b6d403c7d16f2ca4ac6ce107050
+#EXTINF:-1 tvg-id="你摊上事了-孙涛" group-title="相声小品",你摊上事了-孙涛
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=467553d38ed7d2b3b59a411e536bd3
+#EXTINF:-1 tvg-id="你爹就是俺爹-孙涛孙梅" group-title="相声小品",你爹就是俺爹-孙涛孙梅
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4263d9f015c7891b7757ed2b6fb6ac
+#EXTINF:-1 tvg-id="假如爱有天意-蒋欣常远" group-title="相声小品",假如爱有天意-蒋欣常远
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=41a31b49d1b998b4edd42652c8cc95
+#EXTINF:-1 tvg-id="假如爱有来生-蒋欣常远" group-title="相声小品",假如爱有来生-蒋欣常远
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=96e738f43d6b57beca985d23b3f656
+#EXTINF:-1 tvg-id="假戏真做-宋小宝沈梦辰" group-title="相声小品",假戏真做-宋小宝沈梦辰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=49ea9876b50be8e14b175528e03852
+#EXTINF:-1 tvg-id="偏方-程野" group-title="相声小品",偏方-程野
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=68441d0d0cab2da8fb03fe1e8fa79b
+#EXTINF:-1 tvg-id="偶买尬-宋小宝柳岩" group-title="相声小品",偶买尬-宋小宝柳岩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1f291f0c9101d995d2126657258250
+#EXTINF:-1 tvg-id="偷金子-张春丰王博李欢欢" group-title="相声小品",偷金子-张春丰王博李欢欢
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c915ab22617002cfb980f77e6753ae
+#EXTINF:-1 tvg-id="八两银子之送匾-许君聪" group-title="相声小品",八两银子之送匾-许君聪
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e8d7c25a0bd9b8157a7c45e6b1560b
+#EXTINF:-1 tvg-id="八十一难-刘旸王建华等" group-title="相声小品",八十一难-刘旸王建华等
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=19bb1fdd54a26efea30cdb146d9e66
+#EXTINF:-1 tvg-id="公主的幸福生活之好日子到头了-贾玲" group-title="相声小品",公主的幸福生活之好日子到头了-贾玲
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0f9ccef9c62585f13bb90cdd08be37
+#EXTINF:-1 tvg-id="公交车上-刘小光田娃" group-title="相声小品",公交车上-刘小光田娃
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=625bd2508266eda272722a5fb49b45
+#EXTINF:-1 tvg-id="养生足浴盆-宋小宝" group-title="相声小品",养生足浴盆-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=747c2750a31fda63c75b5e47c7c2af
+#EXTINF:-1 tvg-id="冯巩相声" group-title="相声小品",冯巩相声
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1a94c20450f9c72a471e8c64539164
+#EXTINF:-1 tvg-id="冯巩郭冬临狗不理包子" group-title="相声小品",冯巩郭冬临狗不理包子
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=61bf26b69b018df9ab61da3ac1d64e
+#EXTINF:-1 tvg-id="决战元宵夜-宋晓峰" group-title="相声小品",决战元宵夜-宋晓峰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0cf09e3ff1b4b4fa7138391b582f33
+#EXTINF:-1 tvg-id="冷风吹心头-马苏潘斌龙" group-title="相声小品",冷风吹心头-马苏潘斌龙
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=094dd53c406f09cbf5e9faeb89c112
+#EXTINF:-1 tvg-id="力工之王-张之栋" group-title="相声小品",力工之王-张之栋
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6f71464dbd58be3cd831a7536e96c4
+#EXTINF:-1 tvg-id="功夫" group-title="相声小品",功夫
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dd20ae02b22235c339877da1920823
+#EXTINF:-1 tvg-id="助阵郭麒麟-郭麒麟" group-title="相声小品",助阵郭麒麟-郭麒麟
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=455d5ede33668c3a7a9b97f55e5d92
+#EXTINF:-1 tvg-id="劫法场-沙溢" group-title="相声小品",劫法场-沙溢
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2ba0bcfec74f154cdc133f8f8c095c
+#EXTINF:-1 tvg-id="华府招亲-宋晓峰程野" group-title="相声小品",华府招亲-宋晓峰程野
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=27ee6582d15bbbb5efd83ab5a41db6
+#EXTINF:-1 tvg-id="卖拐-赵本山" group-title="相声小品",卖拐-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=db24ede44e734ee83fc44e6b3e3550
+#EXTINF:-1 tvg-id="卖车-赵本山" group-title="相声小品",卖车-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=322b910b56671de1e56983917fc8db
+#EXTINF:-1 tvg-id="占位子-沈腾" group-title="相声小品",占位子-沈腾
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bf7991ab4b30fbd1b9fc3d1df4ca32
+#EXTINF:-1 tvg-id="双簧-大兵赵卫国" group-title="相声小品",双簧-大兵赵卫国
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d6ad8725be58fd098ccdb6ff29fbc0
+#EXTINF:-1 tvg-id="发红包-贾冰沙溢" group-title="相声小品",发红包-贾冰沙溢
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=286d92ea5e27b597f65de3c6602e06
+#EXTINF:-1 tvg-id="取钱-郭冬临" group-title="相声小品",取钱-郭冬临
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=89b769024c3b9025f695e5eeea5280
+#EXTINF:-1 tvg-id="史上第一大劫案" group-title="相声小品",史上第一大劫案
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1518fe1771be23644b12af590592e0
+#EXTINF:-1 tvg-id="叶祖新被套路-叶祖新" group-title="相声小品",叶祖新被套路-叶祖新
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d97b6fdb27b8f9ad145a4a6d8aca26
+#EXTINF:-1 tvg-id="吃面-宋小宝" group-title="相声小品",吃面-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4b6a23a6f82749e4645ba01d3d3a66
+#EXTINF:-1 tvg-id="吃面条-乔杉修睿" group-title="相声小品",吃面条-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bb2b6160cb22d61172df339197c1d9
+#EXTINF:-1 tvg-id="吃面条-陈佩斯朱时茂" group-title="相声小品",吃面条-陈佩斯朱时茂
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9d74a863d2eec4022a59cc5b6428e3
+#EXTINF:-1 tvg-id="同学会" group-title="相声小品",同学会
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=24ef30e6f1ef85c6711933f4dc0895&i=0
+#EXTINF:-1 tvg-id="同学会-赵本山" group-title="相声小品",同学会-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6eada62090a252c418d65b77725de6
+#EXTINF:-1 tvg-id="同桌的你" group-title="相声小品",同桌的你
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=52b011914d25a33fbe5c6d1a0e3188
+#EXTINF:-1 tvg-id="同桌的你-赵本山小沈阳" group-title="相声小品",同桌的你-赵本山小沈阳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a4a083f5345df92bc5345317a7239b
+#EXTINF:-1 tvg-id="向领导汇报-大兵" group-title="相声小品",向领导汇报-大兵
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b80f030507baa36864cb34f95f995b
+#EXTINF:-1 tvg-id="吕先生与驴-艾伦" group-title="相声小品",吕先生与驴-艾伦
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cad11d6818dcb7dd0ba7ac66ed83d3
+#EXTINF:-1 tvg-id="听风-宋小宝蒋欣" group-title="相声小品",听风-宋小宝蒋欣
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d102cd90eecf5abd85ee2efabe344c
+#EXTINF:-1 tvg-id="咱们村的事儿-冯巩" group-title="相声小品",咱们村的事儿-冯巩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=39e02ef70c4c27293a90f491313bbc
+#EXTINF:-1 tvg-id="哥俩好-常远宋阳" group-title="相声小品",哥俩好-常远宋阳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e83de469e3bd95b739ea4b4ac93d89
+#EXTINF:-1 tvg-id="喜乐街-贾玲沙溢" group-title="相声小品",喜乐街-贾玲沙溢
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5789c2ba5278ddb206ff9e89e684e5
+#EXTINF:-1 tvg-id="四十而已-贾冰" group-title="相声小品",四十而已-贾冰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e3ca47f960a39a731067fd46e470ab
+#EXTINF:-1 tvg-id="四大才子-小沈阳宋晓峰" group-title="相声小品",四大才子-小沈阳宋晓峰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ddd2f07e725b6711be1555525c4f7f
+#EXTINF:-1 tvg-id="回家-宋小宝" group-title="相声小品",回家-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=94c7856d10134f6b72769ad78de48f
+#EXTINF:-1 tvg-id="坐月子那点儿事-熊乃瑾付辛博" group-title="相声小品",坐月子那点儿事-熊乃瑾付辛博
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ab8204408162e2e56c24d698a5752d
+#EXTINF:-1 tvg-id="坑" group-title="相声小品",坑
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4d6d737d9b0f5838a075423ed70257
+#EXTINF:-1 tvg-id="堵车你开心吗" group-title="相声小品",堵车你开心吗
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2cd41ea69c7b9d3814e07bbccc8a06
+#EXTINF:-1 tvg-id="外卖奇遇记-王宁常远艾伦" group-title="相声小品",外卖奇遇记-王宁常远艾伦
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bb6fb3fa7a54c00a3e77f5f1d776e0
+#EXTINF:-1 tvg-id="外面的世界-乔杉修睿" group-title="相声小品",外面的世界-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5a47d64153b0b02ed9225cb3209f97
+#EXTINF:-1 tvg-id="大城小事-王宁艾伦常远" group-title="相声小品",大城小事-王宁艾伦常远
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=00752859544e2435aa5635f7ae440c
+#EXTINF:-1 tvg-id="天下无贼-潘斌龙崔志佳" group-title="相声小品",天下无贼-潘斌龙崔志佳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2361da40b08aef5ec6e6c72c45a74c
+#EXTINF:-1 tvg-id="天下第一剑-潘斌龙马苏" group-title="相声小品",天下第一剑-潘斌龙马苏
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=481792934e29d03b609abdc3c5f99f
+#EXTINF:-1 tvg-id="天网恢恢-王宁常远蔡明" group-title="相声小品",天网恢恢-王宁常远蔡明
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9cf1202724dbe9646061bfca2b0f21
+#EXTINF:-1 tvg-id="好久不见-刘亮白鸽" group-title="相声小品",好久不见-刘亮白鸽
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=646ba67470c80686f013e2a04ebe54
+#EXTINF:-1 tvg-id="好尴尬-潘斌龙" group-title="相声小品",好尴尬-潘斌龙
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2450e1ad0f626f066db7eb759ee7c1
+#EXTINF:-1 tvg-id="好尴尬之吸血鬼日记-潘斌龙" group-title="相声小品",好尴尬之吸血鬼日记-潘斌龙
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=382e7b1b1bc6f65b26756677cf0f8c
+#EXTINF:-1 tvg-id="如此包装-赵丽蓉巩汉林" group-title="相声小品",如此包装-赵丽蓉巩汉林
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fd735bbd562e9a4b0de5bb09d79008
+#EXTINF:-1 tvg-id="姐夫与小舅子-陈佩斯朱时茂" group-title="相声小品",姐夫与小舅子-陈佩斯朱时茂
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=259d34ee4cfce913b09323e658d590
+#EXTINF:-1 tvg-id="审舅舅-张春丰王博李欢欢" group-title="相声小品",审舅舅-张春丰王博李欢欢
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b64b093e71f28f2dd01a3dbdf7535a
+#EXTINF:-1 tvg-id="家的谎言-崔志佳潘斌龙" group-title="相声小品",家的谎言-崔志佳潘斌龙
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2fa24c843b92a0df2464c49030f8c1
+#EXTINF:-1 tvg-id="对象相对象-田娃" group-title="相声小品",对象相对象-田娃
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c1b21bc19e0898320f87348bcaa782
+#EXTINF:-1 tvg-id="将爱情进行到底" group-title="相声小品",将爱情进行到底
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=13236d9a7df9ca4b01226251c800f3
+#EXTINF:-1 tvg-id="小九老乐" group-title="相声小品",小九老乐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c38dc845454d719413463ea6b00358
+#EXTINF:-1 tvg-id="小九老乐-赵本山" group-title="相声小品",小九老乐-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bef916765f7ff0858c7f8bb0bdfb27
+#EXTINF:-1 tvg-id="小崔说事" group-title="相声小品",小崔说事
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=70d2aa9e13376fbe52f0e6a426b47f
+#EXTINF:-1 tvg-id="小崔说事儿" group-title="相声小品",小崔说事儿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7fffada9a83306c038d58a8811aeb0
+#EXTINF:-1 tvg-id="小棉袄-冯巩张小斐" group-title="相声小品",小棉袄-冯巩张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9f7fae8723541a796b9b2fca45b274
+#EXTINF:-1 tvg-id="就差钱" group-title="相声小品",就差钱
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2fac353a921eab844c1946abfaa2a0
+#EXTINF:-1 tvg-id="就差钱-赵本山" group-title="相声小品",就差钱-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a7d08dc3c9f90935aaf72ba8073369
+#EXTINF:-1 tvg-id="屌丝-大鹏柳岩" group-title="相声小品",屌丝-大鹏柳岩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dd558be66820e4ebc761035c539e2f
+#EXTINF:-1 tvg-id="屌丝2-大鹏柳岩" group-title="相声小品",屌丝2-大鹏柳岩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7cd25850cb0ee109b295b849b94d37
+#EXTINF:-1 tvg-id="巧审驸马爷-宋小宝" group-title="相声小品",巧审驸马爷-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3545bf862d24a651ecdeb78d5d5710
+#EXTINF:-1 tvg-id="巧立名目-牛群冯巩" group-title="相声小品",巧立名目-牛群冯巩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=08d0065391a05f5cb99dd535056240
+#EXTINF:-1 tvg-id="干杯吧爸爸-潘斌龙韩雪" group-title="相声小品",干杯吧爸爸-潘斌龙韩雪
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e0bb25c58d9ff8306e75c81f43e2d2
+#EXTINF:-1 tvg-id="平民英雄-乔杉修睿" group-title="相声小品",平民英雄-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b9f1bed3437f3eb5f9e8f2bc4ba622
+#EXTINF:-1 tvg-id="年终奖奇妙夜1-贾冰" group-title="相声小品",年终奖奇妙夜1-贾冰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8e6a0ae2a0d770beca6f1c99a956b0
+#EXTINF:-1 tvg-id="年终奖奇妙夜2-贾冰" group-title="相声小品",年终奖奇妙夜2-贾冰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cb24982c95066908936ebef74ec4e7
+#EXTINF:-1 tvg-id="幸福密码" group-title="相声小品",幸福密码
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0f29cad7a2db86443cdae18e8899fc
+#EXTINF:-1 tvg-id="幸福密码-郭冬临" group-title="相声小品",幸福密码-郭冬临
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dda75185b4caea1c56e29c340fff48
+#EXTINF:-1 tvg-id="广告双子星-肖旭肥龙" group-title="相声小品",广告双子星-肖旭肥龙
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ae5d8bde0350c55d4f26c4ef18ce55
+#EXTINF:-1 tvg-id="开往春天的幸福" group-title="相声小品",开往春天的幸福
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0cbab4ca17d36bbaa09f0cae2fcb91&i=0
+#EXTINF:-1 tvg-id="强迫症-开心麻花" group-title="相声小品",强迫症-开心麻花
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bc069aedc484ffce43575eb8361657
+#EXTINF:-1 tvg-id="心理学初探-郭冬临黄杨" group-title="相声小品",心理学初探-郭冬临黄杨
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3444c41128ac5286bd17b44bf382ea
+#EXTINF:-1 tvg-id="心病-赵本山" group-title="相声小品",心病-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=51f4964a11ab2209abf9bef7a79092&i=1
+#EXTINF:-1 tvg-id="快乐其实很简单-孙涛闫妮" group-title="相声小品",快乐其实很简单-孙涛闫妮
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e9242424ae348db7739cc49f38dc74
+#EXTINF:-1 tvg-id="怀孕-乔杉修睿" group-title="相声小品",怀孕-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d461a0e684cd6d88828966316538b7
+#EXTINF:-1 tvg-id="总监驾到-张小斐张泰维" group-title="相声小品",总监驾到-张小斐张泰维
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c77a3f6d573e419411e02911748e44
+#EXTINF:-1 tvg-id="总监驾到上海滩-贾玲" group-title="相声小品",总监驾到上海滩-贾玲
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bbf55af503af6eca3d24f38a518448
+#EXTINF:-1 tvg-id="总监驾到婉君-贾玲" group-title="相声小品",总监驾到婉君-贾玲
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c8f000dad485a26b0c1a42c2c9689e
+#EXTINF:-1 tvg-id="总监驾到皇上-贾玲" group-title="相声小品",总监驾到皇上-贾玲
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6fa7eee41d05ef50bc87074b67cbb4
+#EXTINF:-1 tvg-id="总监驾到神雕侠侣-张小斐" group-title="相声小品",总监驾到神雕侠侣-张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7c399a9888fdc4433bc06ca1c92baf
+#EXTINF:-1 tvg-id="总监驾到红高粱-贾玲" group-title="相声小品",总监驾到红高粱-贾玲
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b4218137849029d5e4002c4567e6a8
+#EXTINF:-1 tvg-id="总监驾到西游记-张小斐" group-title="相声小品",总监驾到西游记-张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=327f52b6eebc6248e6e61279e08d85
+#EXTINF:-1 tvg-id="恋爱保险" group-title="相声小品",恋爱保险
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4c4bc67ff2bd5167ae4ed91c6b52cf
+#EXTINF:-1 tvg-id="恋爱倒叙-高晓攀" group-title="相声小品",恋爱倒叙-高晓攀
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3043c7a4ab4ca9b5823eaba7846f65
+#EXTINF:-1 tvg-id="恋爱倒叙2-高晓攀" group-title="相声小品",恋爱倒叙2-高晓攀
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dc8d21a12266fa9cf690a4a4b1819e
+#EXTINF:-1 tvg-id="惊喜年夜饭-宋小宝薛佳凝" group-title="相声小品",惊喜年夜饭-宋小宝薛佳凝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b3d55078b5376d826c498716f06cdd
+#EXTINF:-1 tvg-id="想说爱你不容易-宋小宝" group-title="相声小品",想说爱你不容易-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=399f8c7be4d126cbb281abbefa2098
+#EXTINF:-1 tvg-id="想跳就跳-蔡明潘长江" group-title="相声小品",想跳就跳-蔡明潘长江
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4203ee1d917d2fefc677689942fc5c
+#EXTINF:-1 tvg-id="我想有个家-赵本山" group-title="相声小品",我想有个家-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7881a71536c426b38e231ee9b06075
+#EXTINF:-1 tvg-id="我是演员之偶像团-宋小宝" group-title="相声小品",我是演员之偶像团-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6e49050991285ffb9da09ff1cf54c1
+#EXTINF:-1 tvg-id="我的儿子-牛群冯巩" group-title="相声小品",我的儿子-牛群冯巩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0384efe0e5a5a577e27db620ce393a
+#EXTINF:-1 tvg-id="我的路-沈腾" group-title="相声小品",我的路-沈腾
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=aeba40f6f0bb9d6021b9fa1586db63
+#EXTINF:-1 tvg-id="我要回农村-张子栋" group-title="相声小品",我要回农村-张子栋
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=17bb4323367d644c738a640bf9897c
+#EXTINF:-1 tvg-id="我要报警-石头毛帅帅" group-title="相声小品",我要报警-石头毛帅帅
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fef4f749ffeda88ed755b0c81d14a9
+#EXTINF:-1 tvg-id="我要飞-宋晓峰" group-title="相声小品",我要飞-宋晓峰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3cbd9b7b882499c9015d4d46dd17e5
+#EXTINF:-1 tvg-id="打劫-宋小宝程野" group-title="相声小品",打劫-宋小宝程野
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0cc25245410ff65516697b272de584
+#EXTINF:-1 tvg-id="打工奇遇-赵丽蓉巩汉林" group-title="相声小品",打工奇遇-赵丽蓉巩汉林
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e958da8b80397ab5ca586489efe958
+#EXTINF:-1 tvg-id="扰民了你-蔡明潘长江" group-title="相声小品",扰民了你-蔡明潘长江
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=921caf03b853a986d719b3c5dd2484
+#EXTINF:-1 tvg-id="扶不扶-沈腾" group-title="相声小品",扶不扶-沈腾
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c8d35bfacd312fd70a9fe5b8bbb3eb
+#EXTINF:-1 tvg-id="投其所好-沈腾马丽" group-title="相声小品",投其所好-沈腾马丽
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8ed9a0dbb42a5a30aff011797e7ec7
+#EXTINF:-1 tvg-id="拜师-文松" group-title="相声小品",拜师-文松
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=43223ce11adb826c80df0f5a5dce32
+#EXTINF:-1 tvg-id="拼助理-乔杉修睿" group-title="相声小品",拼助理-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=169895d9ab90d30557abe5a1bcb652
+#EXTINF:-1 tvg-id="捐助" group-title="相声小品",捐助
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=34c5ad8c8f3bdcc6cef98698a43320
+#EXTINF:-1 tvg-id="捐助-赵本山" group-title="相声小品",捐助-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c596b2ce831bdfae73624e8d559329
+#EXTINF:-1 tvg-id="捐助后传" group-title="相声小品",捐助后传
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e987646819279fd3bc16f2db2be2bc
+#EXTINF:-1 tvg-id="插翅难逃之探监-崔志佳" group-title="相声小品",插翅难逃之探监-崔志佳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a308f5cabecdc6b1159e519152efa1
+#EXTINF:-1 tvg-id="插翅难逃之西洋暗器-崔志佳" group-title="相声小品",插翅难逃之西洋暗器-崔志佳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3276ff86a343673f3d8fbdace369c5
+#EXTINF:-1 tvg-id="摔杯为号-刘晓光田娃" group-title="相声小品",摔杯为号-刘晓光田娃
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d377277f1b30134d9d5c41e30919db
+#EXTINF:-1 tvg-id="撕吧吧兄弟-乔杉修睿" group-title="相声小品",撕吧吧兄弟-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=41d2635bfad71c616af0d3715f2837
+#EXTINF:-1 tvg-id="整容归来" group-title="相声小品",整容归来
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=05b3bc8f3bae867f24d82842e5cef7
+#EXTINF:-1 tvg-id="新上海滩-王宁柳岩" group-title="相声小品",新上海滩-王宁柳岩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ae17af8e59f1a2603b5584b47327a1
+#EXTINF:-1 tvg-id="新白蛇传-小沈阳沈春阳" group-title="相声小品",新白蛇传-小沈阳沈春阳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a0b60b970073395d7a52dd8c2314b7
+#EXTINF:-1 tvg-id="新虎口遐想" group-title="相声小品",新虎口遐想
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8e0eb8cd7bb49838995d67d2cac017
+#EXTINF:-1 tvg-id="新邻居-牛群曹然然" group-title="相声小品",新邻居-牛群曹然然
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7b5163c0a799d686984c5a33d581ea
+#EXTINF:-1 tvg-id="新鹊桥会-宋小宝" group-title="相声小品",新鹊桥会-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d9023675c0f38dcd4f616bdeeb1a3c
+#EXTINF:-1 tvg-id="旧曲新歌-冯巩郭冬临" group-title="相声小品",旧曲新歌-冯巩郭冬临
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a3935108b45a2f50be3e299f89f2fe
+#EXTINF:-1 tvg-id="昨天今天明天" group-title="相声小品",昨天今天明天
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b842a90c1936f86692dc2778a61479
+#EXTINF:-1 tvg-id="最佳酒友" group-title="相声小品",最佳酒友
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9bf94e0cdcf8146f0c05af31d91f07
+#EXTINF:-1 tvg-id="最好的礼物-乔杉修睿" group-title="相声小品",最好的礼物-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=845d9bba353328fb47babec29e503f
+#EXTINF:-1 tvg-id="最强天团之四大才子-张泰维" group-title="相声小品",最强天团之四大才子-张泰维
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0589f73a208e76fca7161bffaa98f4
+#EXTINF:-1 tvg-id="最强天团之检查团-张泰维" group-title="相声小品",最强天团之检查团-张泰维
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=81e42357e0c703c6cfa7464e71be85
+#EXTINF:-1 tvg-id="有喜了-宋小宝赵海燕" group-title="相声小品",有喜了-宋小宝赵海燕
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b6e1afaa3ecd4a71abc984567a2690
+#EXTINF:-1 tvg-id="有病没病-赵本山" group-title="相声小品",有病没病-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2f13bdb00f605276c507879e4f6469
+#EXTINF:-1 tvg-id="有话好好说-孙涛邵峰" group-title="相声小品",有话好好说-孙涛邵峰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=03893ff1c396a23a843f9578e9ccd5
+#EXTINF:-1 tvg-id="有钱了-赵本山宋小宝" group-title="相声小品",有钱了-赵本山宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b443c96933b0f47131eef032189133
+#EXTINF:-1 tvg-id="有面儿-宋晓峰许君聪" group-title="相声小品",有面儿-宋晓峰许君聪
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7d6c0474114e14012be2af6a52c2fe
+#EXTINF:-1 tvg-id="来了老妹儿-宋晓峰" group-title="相声小品",来了老妹儿-宋晓峰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=932bcd4e4fd19b2daa6b435775c86e
+#EXTINF:-1 tvg-id="柳岩大鹏" group-title="相声小品",柳岩大鹏
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1da68565eb7f1b25ed49c29b297add
+#EXTINF:-1 tvg-id="欧突欧奇遇-高晓攀" group-title="相声小品",欧突欧奇遇-高晓攀
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=17f82ef9b8d02cab473b14e199c5d7
+#EXTINF:-1 tvg-id="歃血为盟-张春丰王博李欢欢" group-title="相声小品",歃血为盟-张春丰王博李欢欢
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0bc76451326be6824a20e7e0fdd8d1
+#EXTINF:-1 tvg-id="武侠大闯关-贾旭明" group-title="相声小品",武侠大闯关-贾旭明
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b682282161b5d0f9331b4dcb26cd2c
+#EXTINF:-1 tvg-id="每逢佳节必催婚-张凯丽" group-title="相声小品",每逢佳节必催婚-张凯丽
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ffee4226e9f6b392038ef20e35d549
+#EXTINF:-1 tvg-id="毛驴县令-潘长江朱时茂" group-title="相声小品",毛驴县令-潘长江朱时茂
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=012f5ccbcd9d0a0939d674122394a4
+#EXTINF:-1 tvg-id="民间艺术团-宋小宝" group-title="相声小品",民间艺术团-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=92086fed40f178db028327b03d1432
+#EXTINF:-1 tvg-id="江湖恩仇录-潘斌龙" group-title="相声小品",江湖恩仇录-潘斌龙
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5138271066b94a25927c2199e5fdba
+#EXTINF:-1 tvg-id="演戏给你看" group-title="相声小品",演戏给你看
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bb02640ce585c36002088e9fd4ecb7&i=1
+#EXTINF:-1 tvg-id="火炬手" group-title="相声小品",火炬手
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4e81c77b8e9fe9444a11628aae1ef0
+#EXTINF:-1 tvg-id="火炬手-赵本山" group-title="相声小品",火炬手-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8d5e18d599ed7bd28fefc90f4be3af
+#EXTINF:-1 tvg-id="烤串-宋小宝" group-title="相声小品",烤串-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2b75d096d0ab7eade4901b5772c590
+#EXTINF:-1 tvg-id="焦点2+2-贾旭明张康" group-title="相声小品",焦点2+2-贾旭明张康
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=686896e016d9c3ab63ba30dcbc7b7a
+#EXTINF:-1 tvg-id="爱之初体验-乔杉" group-title="相声小品",爱之初体验-乔杉
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b2ccb22bb22b9f3586daf7013d4425
+#EXTINF:-1 tvg-id="爱在路上-贾冰" group-title="相声小品",爱在路上-贾冰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e18c95d6ff9a60b728822d500efcfd
+#EXTINF:-1 tvg-id="爱情不外卖-宋小宝" group-title="相声小品",爱情不外卖-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=77d11a9a6e4ddc309d7017a42cd3c3
+#EXTINF:-1 tvg-id="父与子-贾冰" group-title="相声小品",父与子-贾冰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=814894ee12e1546856e52fa64fc487
+#EXTINF:-1 tvg-id="爸爸父亲爹-魏三" group-title="相声小品",爸爸父亲爹-魏三
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d3811c5f57bc4e3e625c9f79aaafb1
+#EXTINF:-1 tvg-id="牛群冯巩两个弄潮儿" group-title="相声小品",牛群冯巩两个弄潮儿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5752bb2e9ba267609c36728974878e
+#EXTINF:-1 tvg-id="牛群冯巩我的儿子" group-title="相声小品",牛群冯巩我的儿子
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3977819ac3134bc103eb14a76b7f2d
+#EXTINF:-1 tvg-id="牛群冯巩领导冒号" group-title="相声小品",牛群冯巩领导冒号
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3752fd2e9ca2abd0c659e9a1d248a9
+#EXTINF:-1 tvg-id="狭路相逢" group-title="相声小品",狭路相逢
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=aee42dd377768877b4f54555ca5bcb&i=0
+#EXTINF:-1 tvg-id="狭路相逢-宋晓峰" group-title="相声小品",狭路相逢-宋晓峰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7cc70db2a55192e1987ae658414c5b
+#EXTINF:-1 tvg-id="王牌特工-蒋欣常远" group-title="相声小品",王牌特工-蒋欣常远
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b7895fac56285d20b4dba5417b52c8
+#EXTINF:-1 tvg-id="生日快乐" group-title="相声小品",生日快乐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cbb5c9aca26185562cb2cb9fe0161a
+#EXTINF:-1 tvg-id="甲方乙方-贾冰" group-title="相声小品",甲方乙方-贾冰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e32445c8967b6661d1dcfcbea25556
+#EXTINF:-1 tvg-id="疯狂假币-张小伟" group-title="相声小品",疯狂假币-张小伟
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9d3d01d94fb2b04434aa57b985e9e5
+#EXTINF:-1 tvg-id="疯狂旅游团-程野" group-title="相声小品",疯狂旅游团-程野
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8643d8cfb0bd521e4ea90a764d986f
+#EXTINF:-1 tvg-id="疯狂炒作团-程野" group-title="相声小品",疯狂炒作团-程野
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ca8569c659535533ca57e699f108af
+#EXTINF:-1 tvg-id="疯狂的年糕-张小伟" group-title="相声小品",疯狂的年糕-张小伟
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=91f31b59b4122ff40cb793c93f4639
+#EXTINF:-1 tvg-id="疯狂粉丝团-程野" group-title="相声小品",疯狂粉丝团-程野
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=815904be21d11ef28d0300118f87f1
+#EXTINF:-1 tvg-id="疯狂造假团-程野" group-title="相声小品",疯狂造假团-程野
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=81caba87cb2b5165a86cd4b4e96930
+#EXTINF:-1 tvg-id="疯狂鉴宝团-程野" group-title="相声小品",疯狂鉴宝团-程野
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6e57ecb8666700aa5082a22aa411b5
+#EXTINF:-1 tvg-id="相亲1" group-title="相声小品",相亲1
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=62f3364405d9f27f3fe3ccf1adf50e
+#EXTINF:-1 tvg-id="相亲1-赵本山" group-title="相声小品",相亲1-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=24f07fe4818ed2c939cb1038ce9f88
+#EXTINF:-1 tvg-id="相亲2" group-title="相声小品",相亲2
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4db5ae59d10a4d88c3c03d9a136940&i=0
+#EXTINF:-1 tvg-id="相亲2-赵本山" group-title="相声小品",相亲2-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=de86f9799677517aa7ba318f652f55
+#EXTINF:-1 tvg-id="相亲之我想谈恋爱-张小斐" group-title="相声小品",相亲之我想谈恋爱-张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c2f7955274de4c37a5a8b1ee006b4c
+#EXTINF:-1 tvg-id="相亲之非诚勿扰-张小斐" group-title="相声小品",相亲之非诚勿扰-张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cf89c4e841c1da404f18a267df3fae
+#EXTINF:-1 tvg-id="相亲之非诚勿扰2-张小斐" group-title="相声小品",相亲之非诚勿扰2-张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0d5a41242f08ea136b1315282e97c5
+#EXTINF:-1 tvg-id="看病-宋小宝" group-title="相声小品",看病-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5a07abb2d8abcc0a3e134343fa500c
+#EXTINF:-1 tvg-id="确认过眼神-张小斐" group-title="相声小品",确认过眼神-张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5fe95d394de50b9388f9a14a610784
+#EXTINF:-1 tvg-id="碰瓷-宋小宝" group-title="相声小品",碰瓷-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b78727396f3353c3a25d5ef3f6d16d
+#EXTINF:-1 tvg-id="私房钱-宋小宝" group-title="相声小品",私房钱-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6e9b8c497ef7b46767b526f79d54a0
+#EXTINF:-1 tvg-id="笑傲江湖-开心麻花" group-title="相声小品",笑傲江湖-开心麻花
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=eadfeb6349ddcb91a13572ee83edd3
+#EXTINF:-1 tvg-id="策划" group-title="相声小品",策划
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=35ddd1969f5540aed92744dd5cafd7
+#EXTINF:-1 tvg-id="策划-赵本山宋丹丹" group-title="相声小品",策划-赵本山宋丹丹
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b4e3bb4442c565ad9063acb4124527
+#EXTINF:-1 tvg-id="美声无罪-崔志佳乔杉等" group-title="相声小品",美声无罪-崔志佳乔杉等
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d56fd93a4f4aa36ab44c22b93ec3e7
+#EXTINF:-1 tvg-id="美好时代-黄海波" group-title="相声小品",美好时代-黄海波
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f06b615a228089372309a6351319de
+#EXTINF:-1 tvg-id="翡翠西瓜-文松杨树林" group-title="相声小品",翡翠西瓜-文松杨树林
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d30fb140a65fcb200514f504b00abe
+#EXTINF:-1 tvg-id="老友记-寇振海" group-title="相声小品",老友记-寇振海
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=af033cdd368e0886c14bd43520148f
+#EXTINF:-1 tvg-id="老有所痒-许君聪" group-title="相声小品",老有所痒-许君聪
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c8b3cacbf390508c674e7df7a7e4da
+#EXTINF:-1 tvg-id="老王卖瓜" group-title="相声小品",老王卖瓜
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=253c975e0e5b5d951160fe5b76a754
+#EXTINF:-1 tvg-id="老王卖瓜-王小利" group-title="相声小品",老王卖瓜-王小利
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=826cb1cfd2cc450adbc2809c93b9f6
+#EXTINF:-1 tvg-id="老舅与外甥2-崔志佳潘斌龙" group-title="相声小品",老舅与外甥2-崔志佳潘斌龙
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4ad219956740d7c1bae5101778f64b
+#EXTINF:-1 tvg-id="老舅和外甥-崔志佳潘斌龙" group-title="相声小品",老舅和外甥-崔志佳潘斌龙
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=102aaaf5bc3367ab3d2361f6bb7c66
+#EXTINF:-1 tvg-id="耙耳朵-张德高" group-title="相声小品",耙耳朵-张德高
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1220e92e99604b992477aae0fc4310
+#EXTINF:-1 tvg-id="聪明丈夫-黄宏" group-title="相声小品",聪明丈夫-黄宏
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2c8111c8900678dce4bafa3d43f45a
+#EXTINF:-1 tvg-id="聪明的小明-贾旭明张康" group-title="相声小品",聪明的小明-贾旭明张康
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=97366b9b7b622c1cd41feb16f14b30
+#EXTINF:-1 tvg-id="自作自受-宋小宝" group-title="相声小品",自作自受-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=81aff8b9f284412b1d97624a2141f4
+#EXTINF:-1 tvg-id="自助餐-于洋赵博" group-title="相声小品",自助餐-于洋赵博
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=05747a303ac67cf8bf4d05f70843b5
+#EXTINF:-1 tvg-id="荆轲刺秦-黄宏沙溢邵峰" group-title="相声小品",荆轲刺秦-黄宏沙溢邵峰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b6d23f8b75758ec75dd074fd2ea8b9
+#EXTINF:-1 tvg-id="落跑兄弟-崔志佳潘斌龙" group-title="相声小品",落跑兄弟-崔志佳潘斌龙
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c7911fa2e4aa6fb7014908370ba4b4
+#EXTINF:-1 tvg-id="落跑姐妹之还债-贾玲" group-title="相声小品",落跑姐妹之还债-贾玲
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6787856733ac96e547183c5a938210
+#EXTINF:-1 tvg-id="落跑姐妹之逃婚-贾玲" group-title="相声小品",落跑姐妹之逃婚-贾玲
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d5aed6b1791b048f24f7e89ec6458f
+#EXTINF:-1 tvg-id="虎口遐想1-姜昆" group-title="相声小品",虎口遐想1-姜昆
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=78a9357293db0ec15d84d5080b7e03
+#EXTINF:-1 tvg-id="虎口遐想2-姜昆" group-title="相声小品",虎口遐想2-姜昆
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=40303cb1167dfe521f8ca6492293f2
+#EXTINF:-1 tvg-id="街头卫士" group-title="相声小品",街头卫士
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=12c7a43e0b8866725b2546ede15f12
+#EXTINF:-1 tvg-id="街头卫士-句号" group-title="相声小品",街头卫士-句号
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fcbcec06bd689e0b1246472f8c4bf8
+#EXTINF:-1 tvg-id="表白-宋小宝" group-title="相声小品",表白-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ed3c10b5d37658d463745948612337
+#EXTINF:-1 tvg-id="要条件" group-title="相声小品",要条件
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8d7dbac4cf29bdf867904b685e19c7
+#EXTINF:-1 tvg-id="要条件-魏文亮" group-title="相声小品",要条件-魏文亮
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6bafc1587c31786add712045dce003
+#EXTINF:-1 tvg-id="警察与小偷-陈佩斯" group-title="相声小品",警察与小偷-陈佩斯
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d265cf8e4b4a7f3de173873426a354
+#EXTINF:-1 tvg-id="诗和远方-宋晓峰" group-title="相声小品",诗和远方-宋晓峰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a8bef080d5c35152787acb417f11e1
+#EXTINF:-1 tvg-id="谁是杨贵妃-贾玲" group-title="相声小品",谁是杨贵妃-贾玲
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7eebe02c081946ed2262555f193aca
+#EXTINF:-1 tvg-id="谁替我证明-潘长江巩汉林" group-title="相声小品",谁替我证明-潘长江巩汉林
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f99e0320fa60e9b0733d4150db2733
+#EXTINF:-1 tvg-id="谈啥别谈钱-潘长江" group-title="相声小品",谈啥别谈钱-潘长江
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=06a022d060b0bbd3d745d954149f78
+#EXTINF:-1 tvg-id="贾总的演讲-贾冰" group-title="相声小品",贾总的演讲-贾冰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=773cb2f8337619c15400b08af13914
+#EXTINF:-1 tvg-id="贾总的烦恼-贾冰" group-title="相声小品",贾总的烦恼-贾冰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e0501871e8cc1fd051b31f143bd8f1
+#EXTINF:-1 tvg-id="赤壁-艾伦魏翔柳岩" group-title="相声小品",赤壁-艾伦魏翔柳岩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=00a98d998ea96f952244ce5ff95a7b
+#EXTINF:-1 tvg-id="走过场-沈腾马丽" group-title="相声小品",走过场-沈腾马丽
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e1ab83ab09835b6bd7481befb913dc
+#EXTINF:-1 tvg-id="超级大明星" group-title="相声小品",超级大明星
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8104cdd7c7409ef777a81b27b3d994
+#EXTINF:-1 tvg-id="超级大明星-小沈阳" group-title="相声小品",超级大明星-小沈阳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8b2ca2a92ca80bfb0a7a7d6862aa80
+#EXTINF:-1 tvg-id="超级神探-潘斌龙崔志佳" group-title="相声小品",超级神探-潘斌龙崔志佳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cd6307f72c38939559ad1c8816b111
+#EXTINF:-1 tvg-id="足疗-黄宏" group-title="相声小品",足疗-黄宏
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5191bdecbebc95fa9a35f9fc666f1b
+#EXTINF:-1 tvg-id="路通了-孙涛" group-title="相声小品",路通了-孙涛
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=28956bb6786a53643793be73c0cd16
+#EXTINF:-1 tvg-id="车站奇遇-蔡明潘长江" group-title="相声小品",车站奇遇-蔡明潘长江
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1a582c927a5aef2a3bdf49780cdf08
+#EXTINF:-1 tvg-id="返乡-冯巩" group-title="相声小品",返乡-冯巩
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=79e79716efce2b43dc19680a516f76
+#EXTINF:-1 tvg-id="这事你笨想-乔杉修睿" group-title="相声小品",这事你笨想-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=37f9ef822221a462af64066040760e
+#EXTINF:-1 tvg-id="送项链-郭冬临" group-title="相声小品",送项链-郭冬临
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=76ef3346114d8fd7e141d151a1c4e6
+#EXTINF:-1 tvg-id="逃跑吧兄弟-卜钰" group-title="相声小品",逃跑吧兄弟-卜钰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1abc27029c02e7f35342687968ff52
+#EXTINF:-1 tvg-id="速度与激情-乔杉修睿" group-title="相声小品",速度与激情-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c44ff3051527877c25ab48a78d423d
+#EXTINF:-1 tvg-id="逼供-乔杉修睿" group-title="相声小品",逼供-乔杉修睿
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e3953deb0194bc7fca668acdde6394
+#EXTINF:-1 tvg-id="那一夜-文松" group-title="相声小品",那一夜-文松
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e3abc26dbb9557a9710e31d6110951
+#EXTINF:-1 tvg-id="酒后吐真言" group-title="相声小品",酒后吐真言
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3edccdb934f5e253d87f492c8aa1b7
+#EXTINF:-1 tvg-id="钟点工-赵本山" group-title="相声小品",钟点工-赵本山
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=df86e67b1dc1a7cbb3b36f3df24e81
+#EXTINF:-1 tvg-id="钱因后果-宋晓峰文松" group-title="相声小品",钱因后果-宋晓峰文松
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=43eb27fb33f441e25d6568775fdaa4
+#EXTINF:-1 tvg-id="铡美案-宋小宝文松" group-title="相声小品",铡美案-宋小宝文松
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5962557b2f1d48a0f36cb7dd468aae
+#EXTINF:-1 tvg-id="银行大厅趣事-王雪冬" group-title="相声小品",银行大厅趣事-王雪冬
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7e18c65c84c3176e42cc2dcd358e31
+#EXTINF:-1 tvg-id="阳仔演笑会" group-title="相声小品",阳仔演笑会
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=487c406f864f5acf27218c008cd0ac
+#EXTINF:-1 tvg-id="阳仔演笑会2" group-title="相声小品",阳仔演笑会2
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=55b0b864b23755faeb697e47be8b72
+#EXTINF:-1 tvg-id="阳仔演笑会3-小沈阳" group-title="相声小品",阳仔演笑会3-小沈阳
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4e201dd2fdb0d37a3cd487bb2f37ad
+#EXTINF:-1 tvg-id="非诚不找-宋晓峰文松" group-title="相声小品",非诚不找-宋晓峰文松
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b0c31d96600a49cb84f784bc519977
+#EXTINF:-1 tvg-id="非诚勿扰-许君聪" group-title="相声小品",非诚勿扰-许君聪
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fe5fac7bf651b4b86206560a2948dc
+#EXTINF:-1 tvg-id="非诚来扰" group-title="相声小品",非诚来扰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a9341343020cc53fdb348fc8dbf609
+#EXTINF:-1 tvg-id="非诚来扰-宋小宝" group-title="相声小品",非诚来扰-宋小宝
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=33ee925485fd62018d3550d0fb51d8
+#EXTINF:-1 tvg-id="面子-贾玲张小斐" group-title="相声小品",面子-贾玲张小斐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9739f18b568a9014372b7aa74773a8
+#EXTINF:-1 tvg-id="面试-贾冰" group-title="相声小品",面试-贾冰
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=410687d19c32a91313784313669b1f
+#EXTINF:-1 tvg-id="面试-郭冬临" group-title="相声小品",面试-郭冬临
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=06b33bf3d5e127a95c591f176616bf
+#EXTINF:-1 tvg-id="飞天梦-潘长江" group-title="相声小品",飞天梦-潘长江
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=605570460785fe3e271acd4b1615d2
+#EXTINF:-1 tvg-id="饭局-崔大笨" group-title="相声小品",饭局-崔大笨
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2f1fdac2c2979b3754a199bd101644
+#EXTINF:-1 tvg-id="马路情歌" group-title="相声小品",马路情歌
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a38a42173a566e12c2fef808a05832
+#EXTINF:-1 tvg-id="魂斗罗-陈赫" group-title="相声小品",魂斗罗-陈赫
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=41eef09b86acd924bba5acf00511b3
+#EXTINF:-1 tvg-id="黄师傅-沙溢" group-title="相声小品",黄师傅-沙溢
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=46c6e35db4c7365774530812918173
+#EXTINF:-1 tvg-id="宁德文化旅游" group-title="福建",宁德文化旅游
+https://live.0593tv.cn/live/d1znvar7tabf.m3u8
+#EXTINF:-1 tvg-id="宁德新闻综合" group-title="福建",宁德新闻综合
+https://live.0593tv.cn/live/aedcnbnyl2jd.m3u8
+#EXTINF:-1 tvg-id="德化电视台" group-title="福建",德化电视台
+https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
+#EXTINF:-1 tvg-id="晋江电视台" group-title="福建",晋江电视台
+https://live.ijjnews.com/jjtv/sd/live.m3u8
+#EXTINF:-1 tvg-id="石狮新闻综合" group-title="福建",石狮新闻综合
+https://live-new.chinashishi.net/SSTV/sd/live.m3u8
+#EXTINF:-1 tvg-id="西安丝路频道" group-title="陕西地区",西安丝路频道
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ebb4d1610982272426a902197ac034
+#EXTINF:-1 tvg-id="西安戏剧影视" group-title="陕西地区",西安戏剧影视
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=06e60ce27f4a0fd37c2a9b660d9eef
+#EXTINF:-1 tvg-id="西安新闻综合" group-title="陕西地区",西安新闻综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=698fc17be907fd0650fd40c101d969
+#EXTINF:-1 tvg-id="西安移动电视" group-title="陕西地区",西安移动电视
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5de5beeaa7ad8c57c5c7ad2417fb32
+#EXTINF:-1 tvg-id="西安都市频道" group-title="陕西地区",西安都市频道
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=695233067d0442ea5dcf71f6563eba
+#EXTINF:-1 tvg-id="五四广场" group-title="青岛景观",五四广场
+https://video10.qtv.com.cn/aqdwsgc2022/manifest.m3u8
+#EXTINF:-1 tvg-id="奥帆中心" group-title="青岛景观",奥帆中心
+https://video10.qtv.com.cn/aqdafzx2022/manifest.m3u8
+#EXTINF:-1 tvg-id="快速路大润发方向" group-title="青岛景观",快速路大润发方向
+https://video10.qtv.com.cn/sxt1/manifest.m3u8
+#EXTINF:-1 tvg-id="胶宁高架福州路口" group-title="青岛景观",胶宁高架福州路口
+https://video10.qtv.com.cn/sxt3/manifest.m3u8
+#EXTINF:-1 tvg-id="胶宁高架银川西路口" group-title="青岛景观",胶宁高架银川西路口
+https://video10.qtv.com.cn/sxt2/manifest.m3u8
+#EXTINF:-1 tvg-id="格尔木新闻综合" group-title="青海",格尔木新闻综合
+https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
+#EXTINF:-1 tvg-id="海东综合频道" group-title="青海",海东综合频道
+https://hls-hdapp.hdhhy.cn/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326dfd&t=1886228277
+#EXTINF:-1 tvg-id="七台河新闻" group-title="黑龙江区",七台河新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c17a1187c340e16810bc431bad9868
+#EXTINF:-1 tvg-id="七台河新闻综合" group-title="黑龙江区",七台河新闻综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8c6d30c5300286f756b1e61f587bd4
+#EXTINF:-1 tvg-id="东宁综合" group-title="黑龙江区",东宁综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b4e49162b0862707c952f2b82a174e&i=0
+#EXTINF:-1 tvg-id="五常综合" group-title="黑龙江区",五常综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=44033adb31777c5ea5636b4089e07b&i=0
+#EXTINF:-1 tvg-id="依兰新闻综合" group-title="黑龙江区",依兰新闻综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f9f88cf2b0f3630d18f9f16cec7a06
+#EXTINF:-1 tvg-id="依兰综合" group-title="黑龙江区",依兰综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=54812f09bce22bfaa08a4506bb736d
+#EXTINF:-1 tvg-id="依安综合" group-title="黑龙江区",依安综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ecb24120037e2434d109ba3ddc8ab3&i=1
+#EXTINF:-1 tvg-id="克东综合" group-title="黑龙江区",克东综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=03de19e6867ad8a08978822543694a&i=1
+#EXTINF:-1 tvg-id="勃利综合" group-title="黑龙江区",勃利综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0688e61ff5498a6a1b4e089522fceb
+#EXTINF:-1 tvg-id="勃利综合频道" group-title="黑龙江区",勃利综合频道
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8d7c80fb3169369b605ec1874f5c78
+#EXTINF:-1 tvg-id="同江电视台" group-title="黑龙江区",同江电视台
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d10edaf15c21ec8590bef8f04de3df
+#EXTINF:-1 tvg-id="同江综合" group-title="黑龙江区",同江综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6a1693b4b73d40cbcb17b039c1809f
+#EXTINF:-1 tvg-id="呼兰综合" group-title="黑龙江区",呼兰综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f0340a8e7bdf47c13240b94ad1a11c
+#EXTINF:-1 tvg-id="呼玛综合" group-title="黑龙江区",呼玛综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=eaa409b7289e7b233fdfd635889cdc&i=1
+#EXTINF:-1 tvg-id="哈尔滨娱乐" group-title="黑龙江区",哈尔滨娱乐
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=68d7983fc18f8219a17cd8bbad3081&i=1
+#EXTINF:-1 tvg-id="哈尔滨都市" group-title="黑龙江区",哈尔滨都市
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5ae58aca7d0f5a027fb9c9423d6c32
+#EXTINF:-1 tvg-id="嘉荫综合" group-title="黑龙江区",嘉荫综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dbb09de3bd3b83d34b7cb46ee53ce9&i=1
+#EXTINF:-1 tvg-id="孙吴综合" group-title="黑龙江区",孙吴综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fc98a7797611184ec380c5c5d7732a&i=1
+#EXTINF:-1 tvg-id="安达综合" group-title="黑龙江区",安达综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=592c2717cb244b88aa151edbf8f023&i=1
+#EXTINF:-1 tvg-id="富锦综合" group-title="黑龙江区",富锦综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d2cd70421e473c56a7eb38ff27283f
+#EXTINF:-1 tvg-id="尚志新闻综合" group-title="黑龙江区",尚志新闻综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=63ee28c1e0003007875e629213abd5
+#EXTINF:-1 tvg-id="尚志综合" group-title="黑龙江区",尚志综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a2ace9b34649b0d1a898f35dab65bf
+#EXTINF:-1 tvg-id="巴彦电视台" group-title="黑龙江区",巴彦电视台
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7805f9282ae298ea892c4efb306c10
+#EXTINF:-1 tvg-id="巴彦综合" group-title="黑龙江区",巴彦综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1591951bd6294f6ba87bf356a938db
+#EXTINF:-1 tvg-id="庆安综合" group-title="黑龙江区",庆安综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b7fd2ee61ef54a5b8188c69381fb53&i=1
+#EXTINF:-1 tvg-id="延寿综合" group-title="黑龙江区",延寿综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ebbd9c39af7bfc8e03580ad0d01f5a&i=1
+#EXTINF:-1 tvg-id="拜泉综合" group-title="黑龙江区",拜泉综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=22b22f2a71906675642cfc043a5268&i=1
+#EXTINF:-1 tvg-id="方正综合" group-title="黑龙江区",方正综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0508ed8fb210a5bdb4090817e575c6&i=1
+#EXTINF:-1 tvg-id="望奎综合" group-title="黑龙江区",望奎综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1046db327b24c4aa89a7b4cbe83695&i=1
+#EXTINF:-1 tvg-id="林口综合" group-title="黑龙江区",林口综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dfb9ee2f3599b70b8363bbcfffe6e1
+#EXTINF:-1 tvg-id="汤原综合" group-title="黑龙江区",汤原综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=317d6a699644466da7afcc9cde037f&i=0
+#EXTINF:-1 tvg-id="泰来综合" group-title="黑龙江区",泰来综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=73869a33f6e7c413a84ddebb115aec&i=0
+#EXTINF:-1 tvg-id="海伦综合" group-title="黑龙江区",海伦综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1c7a599e1ed4172a853577d845848d&i=0
+#EXTINF:-1 tvg-id="海林综合" group-title="黑龙江区",海林综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=741116e06b5f74cfe55b4ddac6b7e3&i=0
+#EXTINF:-1 tvg-id="甘南县综合" group-title="黑龙江区",甘南县综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4643d4714efe99e145ad67cffeb5eb
+#EXTINF:-1 tvg-id="绥化新闻综合" group-title="黑龙江区",绥化新闻综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=eb557eaca4f6043d1b2dd525522b87
+#EXTINF:-1 tvg-id="绥化综合" group-title="黑龙江区",绥化综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=17bdb296595e2f40ff7b0430fcb1e0
+#EXTINF:-1 tvg-id="绥棱综合" group-title="黑龙江区",绥棱综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b7364ac7f3ea7f5a4152a4719a5ecf&i=1
+#EXTINF:-1 tvg-id="绥芬河综合" group-title="黑龙江区",绥芬河综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e4f08f3486ff79eb90aeae51f9bc60&i=0
+#EXTINF:-1 tvg-id="肇东综合" group-title="黑龙江区",肇东综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=47c9ecddac218a2a73a01c20a9a58d&i=1
+#EXTINF:-1 tvg-id="肇源综合" group-title="黑龙江区",肇源综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a3d43e8ad14ee7a8c284a219a576fc
+#EXTINF:-1 tvg-id="虎林综合" group-title="黑龙江区",虎林综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e0a98900dde17eb237853b0c9d1479&i=0
+#EXTINF:-1 tvg-id="讷河综合" group-title="黑龙江区",讷河综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5ccff8dc347a6a8f0a20fa846025f3&i=1
+#EXTINF:-1 tvg-id="通河新闻" group-title="黑龙江区",通河新闻
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5161b4fd247f4a873e2ce74c956b86
+#EXTINF:-1 tvg-id="铁力综合" group-title="黑龙江区",铁力综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1b2df81c706c71b03b6070fb3dffc7
+#EXTINF:-1 tvg-id="铁力综合频道" group-title="黑龙江区",铁力综合频道
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e0a049f4986a4bcb38be9ed2600b66
+#EXTINF:-1 tvg-id="青冈综合" group-title="黑龙江区",青冈综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e26cb90f206ae40b2cef2befbc1f3d&i=0
+#EXTINF:-1 tvg-id="饶河综合" group-title="黑龙江区",饶河综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8111f384f4c7ba14e51865704f1045&i=0
+#EXTINF:-1 tvg-id="鸡东综合" group-title="黑龙江区",鸡东综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=db028e5f788b12ba5eb660ad6c68fd&i=1
+#EXTINF:-1 tvg-id="龙江综合" group-title="黑龙江区",龙江综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3546c8e5008be68696b5d2b2f6ccda&i=0
+#EXTINF:-1 tvg-id="伊春综合" group-title="黑龙江节目",伊春综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e7484ecaf1884ac4e095de7f7f664a&i=0
+#EXTINF:-1 tvg-id="哈尔滨影视" group-title="黑龙江节目",哈尔滨影视
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6400317b9d7a10f7dc5af5890356d8&i=1
+#EXTINF:-1 tvg-id="哈尔滨生活" group-title="黑龙江节目",哈尔滨生活
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=114177688679329151186de92d6085&i=2
+#EXTINF:-1 tvg-id="大庆综合" group-title="黑龙江节目",大庆综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=618d7ea6f54fd7d124d48cdd733898
+#EXTINF:-1 tvg-id="漠河综合" group-title="黑龙江节目",漠河综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=092b7fd0da73cf7a26c8409a6625f1&i=1
+#EXTINF:-1 tvg-id="鸡西综合" group-title="黑龙江节目",鸡西综合
+http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=43049bf01791aed21ffb3a91c35acd

@@ -1,0 +1,7 @@
+# 源地址（含 token，切勿提交）
+.source.txt
+
+# 中间产物
+.work/
+source.m3u
+*.log
