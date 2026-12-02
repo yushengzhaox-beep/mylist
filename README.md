@@ -5,15 +5,15 @@
 ## 订阅地址
 
 ```
-https://raw.githubusercontent.com/<你的用户名>/<仓库名>/main/live.m3u
+https://raw.githubusercontent.com/yushengzhaox-beep/mylist/main/live.m3u
 ```
 
 国内网络拉 raw.githubusercontent 常常很慢或超时，用下面任一加速地址替换：
 
 ```
-https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/live.m3u
-https://ghfast.top/https://raw.githubusercontent.com/<你的用户名>/<仓库名>/main/live.m3u
-https://gh-proxy.com/https://raw.githubusercontent.com/<你的用户名>/<仓库名>/main/live.m3u
+https://cdn.jsdelivr.net/gh/yushengzhaox-beep/mylist@main/live.m3u
+https://ghfast.top/https://raw.githubusercontent.com/yushengzhaox-beep/mylist/main/live.m3u
+https://gh-proxy.com/https://raw.githubusercontent.com/yushengzhaox-beep/mylist/main/live.m3u
 ```
 
 ## 播放器配置
